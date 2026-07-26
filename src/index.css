@@ -1,0 +1,487 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f0f0f0;
+  color: #1a1a1a;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  background: #1a1a2e;
+  color: #a0aec0;
+  font-size: 0.75rem;
+  padding: 6px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar-izq, .topbar-der {
+  display: flex;
+  gap: 20px;
+}
+
+.topbar-der span {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.topbar-der span:hover {
+  color: white;
+}
+
+.header {
+  background: #ffffff;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e2e2e2;
+  max-width: 100%;
+}
+
+.header-logo {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-texto {
+  font-family: "Merriweather", serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #c0392b;
+  letter-spacing: -1px;
+}
+
+.logo-slogan {
+  font-size: 0.72rem;
+  color: #999;
+  margin-top: 2px;
+}
+
+.banner-img {
+  height: 70px;
+  border-radius: 6px;
+  object-fit: cover;
+  opacity: 0.85;
+}
+
+.navbar {
+  background: #c0392b;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navbar-contenido {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+}
+
+.nav-link {
+  color: white;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 12px 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link:hover, .nav-link.activo {
+  background: rgba(0,0,0,0.2);
+}
+
+.breaking {
+  background: #f8f8f8;
+  border-bottom: 2px solid #c0392b;
+  padding: 8px 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.82rem;
+}
+
+.breaking-label {
+  background: #c0392b;
+  color: white;
+  font-weight: 900;
+  padding: 3px 10px;
+  border-radius: 3px;
+  font-size: 0.72rem;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.breaking-texto {
+  color: #333;
+  font-weight: 500;
+}
+
+.contenido-principal {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  flex: 1;
+  width: 100%;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  grid-template-rows: auto auto;
+  gap: 24px;
+}
+
+.columna-principal {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.columna-lateral {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.fila-completa {
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+
+.seccion-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #c0392b;
+  border-bottom: 2px solid #c0392b;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
+
+.card-principal {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-principal-imagen-wrapper {
+  position: relative;
+}
+
+.card-principal-imagen {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-principal-cuerpo {
+  padding: 22px;
+}
+
+.card-principal-titulo {
+  font-family: "Merriweather", serif;
+  font-size: 1.6rem;
+  font-weight: 900;
+  line-height: 1.35;
+  color: #111;
+  margin: 8px 0 12px;
+}
+
+.card-principal-texto {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.grid-tres {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.grid-cuatro {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.card-imagen-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-imagen {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-imagen {
+  transform: scale(1.04);
+}
+
+.etiqueta {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #c0392b;
+  color: white;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.card-cuerpo {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background: white;
+}
+
+.card-titulo {
+  font-family: "Merriweather", serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #111;
+  margin: 6px 0 8px;
+}
+
+.card-texto {
+  font-size: 0.82rem;
+  color: #666;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-tiempo {
+  font-size: 0.72rem;
+  color: #999;
+  font-weight: 500;
+}
+
+.card-btn {
+  margin-top: 14px;
+  background: #c0392b;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  align-self: flex-start;
+}
+
+.card-btn:hover {
+  background: #a93226;
+  transform: scale(1.02);
+}
+
+.card-lista {
+  display: flex;
+  gap: 12px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 10px;
+  transition: all 0.2s ease;
+}
+
+.card-lista:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.card-lista-imagen {
+  width: 90px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.card-lista-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.etiqueta-pequeña {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #c0392b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card-lista-titulo {
+  font-family: "Merriweather", serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #111;
+}
+
+.indicadores {
+  background: white;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.indicador-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+.indicador-item:last-child {
+  border-bottom: none;
+}
+
+.indicador-valor {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.verde {
+  color: #27ae60;
+}
+
+.rojo {
+  color: #c0392b;
+}
+
+.footer {
+  background: #1a1a2e;
+  color: #718096;
+  text-align: center;
+  padding: 24px;
+  font-size: 0.82rem;
+  margin-top: 40px;
+}
+
+.mensaje {
+  text-align: center;
+  padding: 60px 0;
+  font-size: 1.1rem;
+  color: #718096;
+}
+
+.error {
+  color: #c0392b;
+  font-weight: 700;
+}
+
+@media (max-width: 980px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .columna-lateral {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .fila-completa {
+    grid-row: 3;
+  }
+
+  .grid-tres {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-cuatro {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 16px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .banner-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .grid-tres, .grid-cuatro {
+    grid-template-columns: 1fr;
+  }
+
+  .card-principal-imagen {
+    height: 220px;
+  }
+
+  .card-principal-titulo {
+    font-size: 1.2rem;
+  }
+}
